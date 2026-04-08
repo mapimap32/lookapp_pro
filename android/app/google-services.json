@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "663279325099",
+    "project_id": "lookapp-pro-miguel26",
+    "storage_bucket": "lookapp-pro-miguel26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663279325099:android:f023039819c999f1d54cee",
+        "android_client_info": {
+          "package_name": "com.example.lookapp_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCM9aIsh_nmeqzXAZnIbET1kJ3vDFG3F9Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663279325099:android:c6e9411b079c37fbd54cee",
+        "android_client_info": {
+          "package_name": "com.lookapp.pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCM9aIsh_nmeqzXAZnIbET1kJ3vDFG3F9Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

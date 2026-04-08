@@ -1,0 +1,23 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/App.framework
+
+# Android
+android/.gradle/
+android/app/build/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
